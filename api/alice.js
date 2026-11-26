@@ -82,7 +82,7 @@ async function askGemini(history, userText, searchContext) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           contents,
-          generationConfig: { temperature: 0.6, maxOutputTokens: 220 }
+          generationConfig: { temperature: 0.6, maxOutputTokens: 220, thinkingConfig: { thinkingBudget: 0 } }
         }),
         signal: controller.signal
       }
