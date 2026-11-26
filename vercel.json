@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/alice.js": {
+      "maxDuration": 10
+    }
+  }
+}
