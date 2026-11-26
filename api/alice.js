@@ -72,7 +72,7 @@ async function askGemini(history, userText, searchContext) {
   contents.push({ role: "user", parts: [{ text: prompt }] });
 
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 6200);
+  const timer = setTimeout(() => controller.abort(), 3500);
 
   try {
     const response = await fetch(
